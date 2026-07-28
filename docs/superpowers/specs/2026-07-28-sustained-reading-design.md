@@ -32,6 +32,17 @@ El planteamiento inicial hablaba de "más de 30 minutos seguidos". **El 30 no es
 | Formato | **Markdown** | Versionable, diffs legibles, editable por agentes |
 | Orquestación | **Pipeline de 3 olas, un carril por dominio** | Checkpoint humano entre olas |
 
+### Decisiones añadidas en el checkpoint de la Ola 1 (2026-07-28)
+
+Registro completo y consecuencias en [`research/briefs/00-wave1-consolidation.md`](../../../research/briefs/00-wave1-consolidation.md) §8, que es **vinculante para la Ola 2**.
+
+| Decisión | Elección | Implicación |
+|---|---|---|
+| Carriles nuevos | **Solo L8** | L9 y L10 rechazados; la absorción sigue repartida entre L4 y L5, y las literaturas externas se reasignan a L1/L2/L5/L6 |
+| Entregable | **Solo lo demostrado** | **Ninguna curva estimada, en ningún sitio.** La evidencia `R3`/`R4` sirve para mecanismo, nunca para estimar tiempos, umbrales ni formas de curva. Una ausencia documentada es un resultado válido |
+| Literatura gris | **Solo descriptiva** | Telemetría de e-readers y reportes de la industria describen *cuánto* lee la gente. Nunca sostienen una afirmación causal |
+| Alcance | **Sin cambios** | Fuera: efectos de por vida y reserva cognitiva; lectura dañina (noticias, feeds, doomscrolling) |
+
 ---
 
 ## 3. Carriles de investigación
@@ -45,8 +56,11 @@ El planteamiento inicial hablaba de "más de 30 minutos seguidos". **El 30 no es
 | **L5** | Abstracción y pensamiento de orden superior | *Deep reading*, inferencia, seguimiento de argumentos largos |
 | **L6** | Efectos fisiológicos y del sistema nervioso | Autonómico (HRV), sistema visual/ocular, postura, papel vs. pantalla |
 | **L7** | Descubrimiento (*lo que no sé que no sé*) | Carril de Ola 1 cuya única misión es sacar a la luz temas no anticipados. **Puede generar carriles nuevos antes de la Ola 2** |
+| **L8** | Memoria, consolidación y la ventana post-lectura | *Aprobado en el checkpoint de la Ola 1.* Retención, interferencia, consolidación durante el sueño, y efectos circadianos. Los otros carriles paran el reloj al cerrar el libro; L8 sigue midiendo |
 
 L2 es el dueño explícito de la pregunta "¿cuánto tiempo importa?". Los demás carriles reportan efectos dependientes de duración hacia L2.
+
+L8 se añadió tras la Ola 1: lo propusieron L1 y L7 de forma independiente. Se rechazaron L9 (absorción y fenomenología) y L10 (base de evidencia de larga duración); las consecuencias de ambos rechazos están registradas en la consolidación.
 
 ---
 
@@ -133,6 +147,10 @@ Una carpeta por ola, un archivo por carril. Deliberadamente plano.
 | Ola | Estado |
 |---|---|
 | Andamiaje (este spec + estructura) | ✅ hecho |
-| Ola 1 — Scoping | ⬜ pendiente |
-| Ola 2 — Búsqueda y verificación | ⬜ pendiente |
+| Ola 1 — Scoping (L1–L7) | ✅ hecho |
+| Checkpoint humano + consolidación | ✅ hecho |
+| Ola 1b — Brief de L8 | ✅ hecho |
+| Ola 2 — Búsqueda y verificación | ⬜ lista para lanzar (7 carriles: L1–L6 y L8; L7 ya cumplió su función y no vuelve a correr) |
 | Ola 3 — Síntesis | ⬜ pendiente |
+
+**Hallazgo convergente de la Ola 1:** cinco carriles concluyeron por separado que probablemente no existe literatura primaria que varíe la duración de la lectura *dentro de una sesión*. L6 es la excepción (optometría, ergonomía, salud ocupacional). Esto no detiene el proyecto — reformula el entregable, y la decisión E del checkpoint fija que se reporte el hueco en lugar de rellenarlo con estimaciones.

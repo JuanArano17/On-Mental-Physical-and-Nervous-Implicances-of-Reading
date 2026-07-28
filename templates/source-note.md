@@ -20,11 +20,25 @@ Repeat this block per source.
 - **Authors / year:** 
 - **Venue:** 
 - **DOI / URL:** 
-- **Type:** empirical study · review · meta-analysis · book · theoretical
+- **Type:** empirical study · review · meta-analysis · book · theoretical · **grey** (industry/telemetry)
 - **Verification:** `VERIFIED` · `UNVERIFIED` · `DISPUTED`
   - Exists: yes / no
   - DOI or URL resolves: yes / no
   - Claim matches source: yes / no — *if no, say what the source actually says*
+
+**Tags** — see `research/briefs/00-wave1-consolidation.md` §2 for definitions and licensing rules. The first three are mandatory on every source.
+
+- **Design:** `[W]` within-session · `[M]` condition contrast · `[T]` training/longitudinal · `[B]` between-person
+- **Proximity:** `R1` continuous prose reading · `R2` reading-adjacent (lectures) · `R3` effortful non-linguistic · `R4` vigilance/detection
+- **Timescale:** `T-MS` · `T-SEC` · `T-MIN` · `T-TENS` · `T-HR` · `T-DAY` — on every duration claim
+- **Medium:** `PAPER` · `E-INK` · `SCREEN` · `CRT-LEGACY` · `MIXED` · `UNSPECIFIED-NEAR-WORK` · `NOT-READING`, plus transferability `DIRECT` · `PLAUSIBLE` · `MECHANISM-ONLY` · `NOT-TRANSFERABLE`. Required where the finding is medium-sensitive
+- **Control rung:** `0`–`5`. Required on outcome and intervention claims
+
+Three rules that fail a source note if broken:
+
+1. Only `[W]` may support a claim about what happens *during* a long reading session. `[M]` feels like `[W]` and is not.
+2. `R3`/`R4` support **mechanism only**. They may not be used to estimate any timing, threshold or curve shape for reading — not even labelled as inference.
+3. `grey` sources describe **how long people read** and nothing else. Never a causal claim, never an effect of reading on anything.
 
 **Method in one line:** design, sample size, population.
 

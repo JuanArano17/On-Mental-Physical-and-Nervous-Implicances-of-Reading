@@ -13,11 +13,16 @@ La pregunta central no es qué pasa a los 30 minutos. Es **cómo cambian los efe
 | Fase | Estado |
 |---|---|
 | Andamiaje — spec, estructura, plantillas | ✅ hecho |
-| **Ola 1 — Scoping** (qué investigar) | ⬜ pendiente |
-| Ola 2 — Búsqueda y verificación de fuentes | ⬜ pendiente |
+| Ola 1 — Scoping (qué investigar) | ✅ hecho |
+| Checkpoint humano + consolidación | ✅ hecho |
+| **Ola 2 — Búsqueda y verificación de fuentes** | ⬜ lista para lanzar |
 | Ola 3 — Síntesis en mini-papers | ⬜ pendiente |
 
-Aún no hay resultados de investigación. Todo lo que hay son plantillas y el contrato.
+Aún no hay hallazgos: lo que existe es la agenda de investigación (8 briefs) y las reglas que gobiernan la Ola 2.
+
+**Lo más importante que salió de la Ola 1:** cinco carriles concluyeron por separado que probablemente *no existe* literatura que mida qué cambia según cuánto tiempo llevas leyendo dentro de una misma sesión. Los estudios miden una vez al final de una sesión fija, o comparan soportes, o comparan personas. Ninguno recorre la curva. La decisión tomada en el checkpoint es **reportar ese hueco, no rellenarlo con estimaciones**.
+
+Empieza por [`research/briefs/00-wave1-consolidation.md`](research/briefs/00-wave1-consolidation.md) — es vinculante para la Ola 2 y resume todo.
 
 ---
 
@@ -34,8 +39,11 @@ Siete dominios que se investigan en paralelo, uno por carril:
 | L5 | Abstracción y pensamiento de orden superior |
 | L6 | Efectos fisiológicos y del sistema nervioso |
 | L7 | Descubrimiento — *lo que no sabemos que no sabemos* |
+| L8 | Memoria, consolidación y la ventana post-lectura |
 
-L7 puede generar carriles nuevos al final de la Ola 1.
+**L7 ya cumplió su función** y no vuelve a correr: su trabajo era sacar a la luz lo que los otros seis carriles no podían anticipar. Su salida está repartida por la consolidación, y produjo L8.
+
+**L8** es el único carril nuevo aprobado. Existe porque todos los demás paran el reloj cuando cierras el libro: nadie medía qué queda después. Incluye una posibilidad incómoda — que una lectura larga y fluida sea un *mal* evento de aprendizaje, porque la fluidez se siente como comprensión.
 
 ---
 
