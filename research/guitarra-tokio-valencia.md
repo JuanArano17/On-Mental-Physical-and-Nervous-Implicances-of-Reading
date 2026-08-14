@@ -8,6 +8,20 @@
 
 ---
 
+## Actualización 14-ago: la guitarra concreta — Fender Acoustasonic Jazzmaster, Bone White, ¥105.000
+
+- **CITES: limpia.** Acoustasonic moderna: tapa de abeto, cuerpo/mástil de caoba, diapasón de palosanto (indio) o ébano, cejuela sintética. Los instrumentos terminados con estas maderas están exentos (anotación #15) — **cero papeleo**. El aviso de palosanto brasileño/marfil no aplica a este modelo.
+- **Valor: ¥105.000 ≈ 583 € (≈ 530 € si el precio lleva IVA y compras tax-free → pagas ~¥95.500 con pasaporte).** Supera los 430 € de franquicia → se declara en el canal rojo de VLC y, al ser ≤700 €, aplica el **arancel plano del 2,5 %** + IVA 21 %: **≈ 127 €** (≈ 140 € sin tax-free). Si compras más cosas (pedales, accesorios), la franquicia de 430 € sigue disponible para ellas: la guitarra tributa entera pero no «consume» franquicia.
+- **Seguro especializado: innecesario a este valor** — el tope de responsabilidad de KLM (~1.880 €) la cubre; guarda factura y fotos como prueba de valor.
+- **Transporte:** la Acoustasonic es fina y ligera (~2,3 kg; con funda rígida ~7–8 kg). La gig bag Fender que la acompaña **no sirve para bodega**. Una funda tipo Jazzmaster suma ~165–180 cm lineales → cuenta con el recargo oversize (si encuentras una que sume ≤158 cm, te ahorras 100–300 €; mídela en tienda).
+- **Presupuestos con esta guitarra:**
+  - **Ruta A (facturada):** funda (hardshell ¥15–20k u moldeada ATA ¥25–30k) + maleta 76 € + oversize 100–300 € + aduana ~127 € ⇒ **≈ 390–670 € extra**, y la tienes el día 21.
+  - **Ruta B (la tienda envía, si ofrece envío internacional):** porte 110–220 € + IVA/arancel sobre precio+porte ~165–170 € + gestión 12–30 € ⇒ **≈ 290–420 € extra**, sin cargarla; EMS la asegura de sobra; 1–2 semanas de espera.
+  - Asiento extra: desproporcionado para este valor.
+- **Recomendación:** si la tienda envía a España, la Ruta B es más barata y con menos manipulación; si quieres estrenarla ya o la tienda no envía, la Ruta A con funda rígida bien rellena es totalmente razonable. En ambos casos: tax-free con pasaporte, factura con nº de serie, Humidipak dentro (tapa maciza de abeto) y declarar en Valencia.
+
+---
+
 ## Veredicto rápido
 
 1. **KLM no acepta guitarras como equipaje de mano.** Está escrito de forma explícita en su web: si el instrumento supera 55×35×25 cm (una guitarra siempre lo hace), «solo puede aceptarse en un asiento extra o en la bodega». Colarla en cabina no es un plan: incluso si el 787 lo tolerara, el Embraer 195-E2 de la segunda etapa no tiene bins para ella y acabaría en un gate-check sin protección.
